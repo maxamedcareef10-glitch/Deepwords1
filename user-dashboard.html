@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>User Dashboard | DeepWords</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user-dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="index.html" class="sidebar-logo">
+            DeepWords<span>.</span>
+        </a>
+
+        <div class="sidebar-profile">
+            <div class="profile-avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+                <h3 id="sidebarUserName">User</h3>
+                <span>Community Member</span>
+            </div>
+        </div>
+
+        <div class="sidebar-menu">
+
+            <p class="menu-label">MENU</p>
+
+            <a href="#dashboard" class="menu-link active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a href="explore.html" class="menu-link">
+                <i class="fa-solid fa-compass"></i>
+                Explore Quotes
+            </a>
+
+            <a href="#submitQuote" class="menu-link">
+                <i class="fa-solid fa-pen-to-square"></i>
+                Submit Quote
+            </a>
+
+            <a href="#myQuotes" class="menu-link">
+                <i class="fa-solid fa-book-open"></i>
+                My Quotes
+            </a>
+
+            <a href="#profile" class="menu-link">
+                <i class="fa-solid fa-user"></i>
+                My Profile
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="menu-link">
+                <i class="fa-solid fa-globe"></i>
+                Visit Website
+            </a>
+
+            <button id="logoutBtn" class="menu-link logout-btn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOPBAR -->
+        <header class="dashboard-topbar">
+
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome to your DeepWords account.</p>
+            </div>
+
+            <div class="topbar-user">
+                <div class="topbar-avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <span id="navbarUserName">User</span>
+            </div>
+
+        </header>
+
+
+        <div class="dashboard-content" id="dashboard">
+
+            <!-- WELCOME -->
+            <section class="dashboard-welcome">
+
+                <div>
+                    <span class="welcome-label">
+                        <i class="fa-solid fa-sparkles"></i>
+                        USER DASHBOARD
+                    </span>
+
+                    <h1>
+                        Welcome back,
+                        <strong id="userName">User</strong>!
+                    </h1>
+
+                    <p>
+                        Share wisdom, inspire others and make
+                        your words meaningful.
+                    </p>
+
+                    <a href="#submitQuote" class="welcome-btn">
+                        Share Your Wisdom
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="welcome-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE -->
+            <section class="dashboard-section" id="profile">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-subtitle">ACCOUNT INFORMATION</span>
+                        <h2>My Profile</h2>
+                    </div>
+                </div>
+
+                <div class="user-profile-card">
+
+                    <div class="profile-heading">
+                        <div class="large-avatar">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+
+                        <div>
+                            <h3 id="profileName">Loading...</h3>
+                            <span class="user-role">Community Member</span>
+                        </div>
+                    </div>
+
+                    <div class="profile-details">
+
+                        <div class="profile-item">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <span>Full Name</span>
+                                <strong id="profileNameDisplay">Loading...</strong>
+                            </div>
+                        </div>
+
+                        <div class="profile-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <div>
+                                <span>Email Address</span>
+                                <strong id="profileEmail">Loading...</strong>
+                            </div>
+                        </div>
+
+                        <div class="profile-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <span>Account Role</span>
+                                <strong class="user-role">User</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- SUBMIT QUOTE -->
+            <section class="dashboard-section" id="submitQuote">
+
+                <div class="section-heading">
+                    <div>
+                        <span class="section-subtitle">CONTRIBUTE TO OUR COMMUNITY</span>
+                        <h2>Share Your Wisdom</h2>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+
+                    <p class="section-description">
+                        Share your favorite quote with the DeepWords
+                        community. Your submission will be reviewed
+                        by our administrator.
+                    </p>
+
+                    <form id="quoteForm">
+
+                        <label for="quote">Your Quote</label>
+
+                        <textarea
+                            id="quote"
+                            placeholder="Write your meaningful quote here..."
+                            required
+                            maxlength="2000"></textarea>
+
+                        <label for="author">Author</label>
+
+                        <input
+                            type="text"
+                            id="author"
+                            placeholder="Enter quote author (optional)"
+                            maxlength="150">
+
+                        <label for="category">Category</label>
+
+                        <select id="category" required>
+
+                            <option value="">Choose Category</option>
+                            <option value="Love">Love</option>
+                            <option value="Life">Life</option>
+                            <option value="Success">Success</option>
+                            <option value="Motivation">Motivation</option>
+                            <option value="Wisdom">Wisdom</option>
+                            <option value="Friendship">Friendship</option>
+                            <option value="Family">Family</option>
+                            <option value="Patience">Patience</option>
+
+                        </select>
+
+                        <button type="submit" id="submitQuoteBtn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            Submit Quote
+                        </button>
+
+                        <p id="quoteMessage" class="quote-message"></p>
+
+                    </form>
+
+                </div>
+
+            </section>
+
+
+            <!-- MY QUOTES -->
+            <section class="dashboard-section" id="myQuotes">
+
+                <div class="section-heading quotes-heading">
+
+                    <div>
+                        <span class="section-subtitle">YOUR CONTRIBUTIONS</span>
+                        <h2>My Submitted Quotes</h2>
+                    </div>
+
+                    <button id="refreshQuotesBtn" class="refresh-btn">
+                        <i class="fa-solid fa-rotate"></i>
+                        Refresh
+                    </button>
+
+                </div>
+
+                <div class="dashboard-card">
+
+                    <p class="section-description">
+                        Track the review status of your submitted quotes.
+                    </p>
+
+                    <div id="myQuotes">
+                        Loading your quotes...
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <a href="index.html" class="sidebar-logo">
+                    DeepWords<span>.</span>
+                </a>
+
+                <p>
+                    Every word carries a meaning.
+                    Every meaning teaches a lesson.
+                </p>
+
+                <small>
+                    © 2026 DeepWords. All rights reserved.
+                </small>
+
+            </footer>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script type="module" src="user-dashboard.js"></script>
+
+</body>
+</html>

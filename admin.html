@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeepWords | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="admin-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <a href="index.html" class="admin-logo">
+                DeepWords<span>.</span>
+            </a>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <button class="nav-item active" data-view="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    Dashboard
+                </button>
+
+                <button class="nav-item" data-view="pending">
+                    <i class="fa-solid fa-clock"></i>
+                    Pending Quotes
+                    <span id="pendingBadge">0</span>
+                </button>
+
+                <button class="nav-item" data-view="approved">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Approved Quotes
+                </button>
+
+                <button class="nav-item" data-view="rejected">
+                    <i class="fa-solid fa-circle-xmark"></i>
+                    Rejected Quotes
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="index.html">
+                    <i class="fa-solid fa-globe"></i>
+                    View Website
+                </a>
+
+                <button id="logoutBtn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+
+                <div>
+                    <p>DEEPWORDS MANAGEMENT</p>
+                    <h1 id="pageTitle">Dashboard</h1>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+                    <div>
+                        <strong>Administrator</strong>
+                        <small>Admin Account</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD VIEW -->
+            <section id="dashboardView" class="admin-view">
+
+                <div class="welcome-box">
+                    <div>
+                        <span>WELCOME BACK</span>
+                        <h2>Manage Your Wisdom Collection.</h2>
+                        <p>Review submissions and manage published quotes.</p>
+                    </div>
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon pending-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <p>Pending Quotes</p>
+                        <h2 id="pendingCount">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon approved-icon">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <p>Approved Quotes</p>
+                        <h2 id="approvedCount">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon rejected-icon">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        <p>Rejected Quotes</p>
+                        <h2 id="rejectedCount">0</h2>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon total-icon">
+                            <i class="fa-solid fa-quote-right"></i>
+                        </div>
+                        <p>Total Quotes</p>
+                        <h2 id="totalCount">0</h2>
+                    </div>
+
+                </div>
+
+
+                <div class="content-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <span>REQUIRES ATTENTION</span>
+                            <h2>Recent Submissions</h2>
+                        </div>
+
+                        <button class="view-all-btn" data-view="pending">
+                            View All
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div id="recentQuotes" class="admin-quotes">
+                        <p>Loading submissions...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUOTES MANAGEMENT VIEW -->
+            <section id="quotesView" class="admin-view" hidden>
+
+                <div class="content-panel">
+
+                    <div class="panel-heading">
+                        <div>
+                            <span>QUOTE MANAGEMENT</span>
+                            <h2 id="listTitle">Pending Quotes</h2>
+                        </div>
+                    </div>
+
+                    <div class="admin-search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input
+                            type="text"
+                            id="adminSearch"
+                            placeholder="Search quotes or authors...">
+                    </div>
+
+                    <div id="quotesList" class="admin-quotes">
+                        <p>Loading quotes...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

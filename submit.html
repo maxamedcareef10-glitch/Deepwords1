@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Submit a Quote | DeepWords</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        .submit-section {
+            min-height: 80vh;
+            padding: 70px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .submit-container {
+            width: 100%;
+            max-width: 650px;
+            background: #111c2e;
+            padding: 40px;
+            border-radius: 18px;
+            border: 1px solid rgba(212, 173, 104, 0.2);
+        }
+
+        .submit-container h1 {
+            font-family: "Playfair Display", serif;
+            color: #d4ad68;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .submit-description {
+            color: #aab4c5;
+            text-align: center;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .form-group {
+            margin-bottom: 22px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #fff;
+            margin-bottom: 9px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 14px;
+            background: #080e1a;
+            border: 1px solid #29364b;
+            border-radius: 9px;
+            color: #fff;
+            font-family: "DM Sans", sans-serif;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: #d4ad68;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .form-group select option {
+            background: #111c2e;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 9px;
+            background: #d4ad68;
+            color: #080e1a;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .submit-button:hover {
+            background: #e7c58a;
+        }
+
+        .submit-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        #submitMessage {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .back-home {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            color: #d4ad68;
+            text-decoration: none;
+        }
+
+        @media(max-width: 600px) {
+            .submit-container {
+                padding: 25px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">DeepWords.</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+        </nav>
+    </header>
+
+    <main class="submit-section">
+
+        <div class="submit-container">
+
+            <h1>Share Your Wisdom</h1>
+
+            <p class="submit-description">
+                Have a meaningful quote to share?
+                Submit it to DeepWords and inspire others.
+            </p>
+
+            <form id="submitQuoteForm">
+
+                <div class="form-group">
+                    <label for="author">Author Name</label>
+
+                    <input
+                        type="text"
+                        id="author"
+                        placeholder="Your name or Anonymous"
+                        maxlength="100"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="quote">Your Quote</label>
+
+                    <textarea
+                        id="quote"
+                        placeholder="Write your meaningful quote here..."
+                        required
+                        maxlength="2000"
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="source">Source (Optional)</label>
+
+                    <input
+                        type="text"
+                        id="source"
+                        placeholder="Book, person, or website"
+                        maxlength="200"
+                    >
+                </div>
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                    id="submitButton"
+                >
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Submit Quote
+                </button>
+
+                <p id="submitMessage"></p>
+
+            </form>
+
+            <a href="index.html" class="back-home">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Home
+            </a>
+
+        </div>
+
+    </main>
+
+    <script type="module" src="submit.js"></script>
+
+</body>
+</html>

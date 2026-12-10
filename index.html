@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeepWords | Wisdom & Quotes</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            DeepWords<span>.</span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="submit.html">Submit Quote</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <!-- AUTH BUTTONS -->
+        <div class="auth-nav" id="authNav">
+
+            <!-- Visitor -->
+            <a href="login.html"
+               class="login-btn"
+               id="loginLink">
+                <i class="fa-regular fa-user"></i>
+                Login
+            </a>
+
+            <!-- Normal User -->
+            <div id="userArea" style="display:none;">
+
+                <span id="navbarUserName"></span>
+
+                <button id="userLogoutBtn" class="login-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </button>
+
+            </div>
+
+            <!-- Admin Only -->
+            <div id="adminArea" style="display:none;">
+
+                <a href="admin.html" class="login-btn">
+                    <i class="fa-solid fa-user-shield"></i>
+                    Admin Dashboard
+                </a>
+
+                <button id="adminLogoutBtn" class="login-btn">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <span class="eyebrow">
+            ✦ WISDOM • KNOWLEDGE • INSPIRATION
+        </span>
+
+        <h1>
+            Discover Words.<br>
+            <span>Understand Life.</span>
+        </h1>
+
+        <p>
+            Explore meaningful quotes, discover their hidden
+            meanings and find wisdom in every word.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="explore.html" class="primary-btn">
+                Explore Quotes
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="submit.html" class="secondary-btn">
+                Share Your Wisdom
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH -->
+    <section class="search-section">
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search quotes, authors or meanings...">
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="categories section">
+
+        <div class="section-title">
+            <span>EXPLORE BY TOPIC</span>
+            <h2>Discover Categories</h2>
+            <p>Find wisdom for every part of life.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="explore.html?category=Love" class="category-card">
+                <i class="fa-solid fa-heart"></i>
+                <h3>Love</h3>
+                <p>Words about love and feelings</p>
+            </a>
+
+            <a href="explore.html?category=Life" class="category-card">
+                <i class="fa-solid fa-earth-africa"></i>
+                <h3>Life</h3>
+                <p>Lessons and experiences</p>
+            </a>
+
+            <a href="explore.html?category=Success" class="category-card">
+                <i class="fa-solid fa-trophy"></i>
+                <h3>Success</h3>
+                <p>Inspiration for achievement</p>
+            </a>
+
+            <a href="explore.html?category=Wisdom" class="category-card">
+                <i class="fa-solid fa-brain"></i>
+                <h3>Wisdom</h3>
+                <p>Knowledge and understanding</p>
+            </a>
+
+            <a href="explore.html?category=Friendship" class="category-card">
+                <i class="fa-solid fa-people-group"></i>
+                <h3>Friendship</h3>
+                <p>The value of true friends</p>
+            </a>
+
+            <a href="explore.html?category=Motivation" class="category-card">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Motivation</h3>
+                <p>Words that inspire action</p>
+            </a>
+
+            <a href="explore.html?category=Family" class="category-card">
+                <i class="fa-solid fa-house"></i>
+                <h3>Family</h3>
+                <p>Love and family values</p>
+            </a>
+
+            <a href="explore.html?category=Patience" class="category-card">
+                <i class="fa-solid fa-leaf"></i>
+                <h3>Patience</h3>
+                <p>Strength through patience</p>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED QUOTE -->
+    <section class="featured section">
+
+        <div class="section-title">
+            <span>HANDPICKED WISDOM</span>
+            <h2>Quote of the Day</h2>
+        </div>
+
+        <div class="featured-card">
+
+            <span>✦ TODAY'S WISDOM</span>
+
+            <h2>
+                When the journey is long,
+                choose suitable shoes,
+                not beautiful ones.
+            </h2>
+
+            <p>— DEEPWORDS COLLECTION</p>
+
+            <a href="quote.html" class="read-more">
+                Discover Meaning
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LATEST QUOTES -->
+    <section class="latest section">
+
+        <div class="section-title">
+            <span>FRESH INSPIRATION</span>
+            <h2>Latest Quotes</h2>
+            <p>Explore recently published wisdom.</p>
+        </div>
+
+        <div id="latestQuotes" class="quotes-grid">
+            <!-- Supabase quotes load here -->
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="about-image">
+            <img src="adminn.jpg"
+                 alt="DeepWords Admin">
+        </div>
+
+        <div class="about-content">
+
+            <span>✦ MEET THE CREATOR</span>
+
+            <h2>Behind Every Word, There Is a Story.</h2>
+
+            <p>
+                Welcome to DeepWords. A platform dedicated
+                to meaningful quotes, wisdom, knowledge
+                and inspiration.
+            </p>
+
+            <p>
+                Created to help people discover the deeper
+                meaning behind words and learn valuable
+                lessons from life.
+            </p>
+
+            <h3>Mohamed Abdi</h3>
+            <small>Founder & Administrator of DeepWords</small>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <a href="index.html" class="logo">
+            DeepWords<span>.</span>
+        </a>
+
+        <p>
+            Every word carries a meaning.
+            Every meaning teaches a lesson.
+        </p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="submit.html">Submit Quote</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 DeepWords. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script type="module" src="js/home.js"></script>
+    <script type="module" src="js/navbar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DeepWords | Quote Details</title>
+
+    <link rel="stylesheet" href="quote.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            DEEP<span>WORDS.</span>
+        </a>
+
+        <a href="index.html" class="back-link">
+            ← Back to Home
+        </a>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- LOADING -->
+
+        <div id="loading" class="loading">
+            Loading wisdom...
+        </div>
+
+
+        <!-- QUOTE CONTENT -->
+
+        <article id="quoteContent" style="display:none;">
+
+            <!-- TOP LABEL -->
+
+            <div class="top-label">
+                DEEPWORDS · WISDOM
+            </div>
+
+
+            <!-- ORIGINAL QUOTE -->
+
+            <section class="quote-section">
+
+                <h1 id="quoteText"></h1>
+
+                <p id="quoteAuthor"></p>
+
+                <span id="quoteCategory" class="category"></span>
+
+            </section>
+
+
+            <!-- LANGUAGE SELECT -->
+
+            <section class="language-section">
+
+                <label for="languageSelect">
+                    Choose Your Language
+                </label>
+
+                <select id="languageSelect">
+
+                    <option value="en">🇬🇧 English</option>
+
+                    <option value="so">🇸🇴 Somali</option>
+
+                    <option value="ar">🇸🇦 Arabic</option>
+
+                    <option value="fr">🇫🇷 French</option>
+
+                    <option value="es">🇪🇸 Spanish</option>
+
+                </select>
+
+            </section>
+
+
+            <!-- QUOTE TRANSLATION -->
+
+            <section class="meaning-section">
+
+                <h2 id="quoteTranslationTitle">
+                    Quote Translation
+                </h2>
+
+                <p id="quoteTranslation"></p>
+
+            </section>
+
+
+            <!-- NORMAL MEANING -->
+
+            <section class="meaning-section">
+
+                <h2 id="normalTitle">
+                    Normal Meaning
+                </h2>
+
+                <p id="normalMeaning"></p>
+
+            </section>
+
+
+            <!-- DEEP MEANING -->
+
+            <section class="meaning-section">
+
+                <h2 id="deepTitle">
+                    Deep Meaning
+                </h2>
+
+                <p id="deepMeaning"></p>
+
+            </section>
+
+
+            <!-- FOOTER -->
+
+            <footer class="footer">
+
+                <p>DeepWords © 2026</p>
+
+                <a href="index.html">
+                    Explore More Wisdom →
+                </a>
+
+            </footer>
+
+        </article>
+
+
+        <!-- ERROR -->
+
+        <div id="errorMessage" class="error" style="display:none;">
+
+            <h2>Quote Not Found</h2>
+
+            <p>This quote is unavailable or does not exist.</p>
+
+            <a href="index.html">Back to Home</a>
+
+        </div>
+
+    </main>
+
+
+    <script type="module" src="js/quote.js"></script>
+
+</body>
+</html>
